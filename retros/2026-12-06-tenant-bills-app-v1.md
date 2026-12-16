@@ -1,6 +1,6 @@
 # Retro: tenant-bills-app v1 (2026-12-06)
 
-Scope: all Claude Code sessions of `tenant-bills-app` v1 (2026-10-26 to 2026-12-08): functional breakdown, grillings, specs, about 55 tickets, implementation. Records: the [retro summary](https://github.com/JeremieLitzler/tenant-bills-app/blob/main/docs/retros/2026-12-06-retro/GRILLING-SUMMARY.md), the [research on the rework causes](https://github.com/JeremieLitzler/tenant-bills-app/blob/main/docs/retros/2026-12-06-retro/v1-rework-causes.md), and the [issue #5 grilling summary](../docs/grillings/2026-12-08-challenge-complexity/GRILLING-SUMMARY.md).
+Scope: all Claude Code sessions of `tenant-bills-app` v1 (2026-10-26 to 2026-12-08): functional breakdown, grillings, specs, about 55 tickets, implementation. Records: the [retro summary](https://github.com/JeremieLitzler/tenant-bills-app/issues/287), the [research on the rework causes](https://github.com/JeremieLitzler/tenant-bills-app/issues/287#issuecomment-7762108042), and the [issue #5 grilling summary](../docs/grillings/2026-12-08-challenge-complexity/GRILLING-SUMMARY.md).
 
 ## Root cause
 
