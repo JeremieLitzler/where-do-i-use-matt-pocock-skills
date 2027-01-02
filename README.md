@@ -3,6 +3,7 @@
 Catalog of my repositories that use [Matt Pocock's skills](https://github.com/mattpocock/skills). A repo is listed when it has the `## Agent skills` section in `CLAUDE.md` or `AGENTS.md`, pointing to `docs/agents/issue-tracker.md`, `triage-labels.md` and `domain.md`.
 
 - [SocialMediaPublisherApp](https://github.com/JeremieLitzler/SocialMediaPublisherApp)
+- [energy-viewer-app](https://github.com/JeremieLitzler/energy-viewer-app)
 - [gmail-to-proton-sync-manager](https://github.com/JeremieLitzler/gmail-to-proton-sync-manager)
 - [iamjeremie.me-with-hugo-theme-stack](https://github.com/JeremieLitzler/iamjeremie.me-with-hugo-theme-stack)
 - [jeremielitzler.fr-with-hugo-theme-stack](https://github.com/JeremieLitzler/jeremielitzler.fr-with-hugo-theme-stack)
